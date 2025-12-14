@@ -1,0 +1,45 @@
+{
+    "average_score": 86.85714285714286,
+    "top_student": {
+        "id": "7",
+        "name": "Mohamad",
+        "score": 95.0
+    },
+    "students": [
+        {
+            "id": "1",
+            "name": "Farah",
+            "score": 85.0
+        },
+        {
+            "id": "2",
+            "name": "Racha",
+            "score": 90.0
+        },
+        {
+            "id": "3",
+            "name": "Nagham",
+            "score": 88.0
+        },
+        {
+            "id": "4",
+            "name": "Mohammad",
+            "score": 78.0
+        },
+        {
+            "id": "5",
+            "name": "Hadil",
+            "score": 92.0
+        },
+        {
+            "id": "6",
+            "name": "Nour",
+            "score": 80.0
+        },
+        {
+            "id": "7",
+            "name": "Mohamad",
+            "score": 95.0
+        }
+    ]
+}

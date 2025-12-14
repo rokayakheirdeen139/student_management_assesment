@@ -1,0 +1,6 @@
+Student Data Summary
+Average Score: 86.86
+
+Top Student:
+Name: Mohamad
+Score: 95.0
